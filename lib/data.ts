@@ -6,6 +6,7 @@ export interface Person {
   role: string;
   affiliation: string;
   link?: string;
+  company?: { label: string; link: string };
   photo?: string; // relative path, e.g. "images/people/stanley-tong.jpg?v=6"
   photoFilter?: string;
   photoScale?: number;
@@ -45,6 +46,7 @@ export const GROUPS: Group[] = [
       { name: "Qiufan Chen", role: "President, World Chinese Science Fiction Association · Award-Winning Science-Fiction Author & Futurist · Assistant Professor", affiliation: "Hong Kong Metropolitan University", link: "https://www.hkmu.edu.hk/hlt/stanleychen/", photo: "images/people/qiufan-chen-2026.webp?v=10", photoPosition: "50% 49%" },
       { name: "Xian Xu", role: "Associate, Cambridge Digital Humanities · Award-Winning AI & Creative Technology Researcher · Assistant Professor of Digital Arts & Creative Industries", affiliation: "Lingnan University", link: "https://www.ln.edu.hk/daci/our-people/faculty/prof-xian-xu", photo: "images/people/xian-xu.jpg?v=9" },
       { name: "Baoyang Chen", role: "Art-Tech Artist & Curator · Chief Curator, Asia Digital Art Exhibition · Director, Advanced Visual Laboratory for AI & Digital Art", affiliation: "Central Academy of Fine Arts", link: "https://baoyangchen.com/", photo: "images/people/baoyang-chen.jpg?v=8" },
+      { name: "Yuqian Sun", role: "AI Narrative Researcher & Artist", company: { label: "Director, 1001nights", link: "https://www.1001nights.ai/" }, affiliation: "Royal College of Art", link: "https://fakecheese.me/", photo: "images/people/yuqian-sun-amber.webp" },
       { name: "Yansong Chen", role: "Digital Media Educator · XR, Immersive Media & Creative Technology Lecturer", affiliation: "Beijing Normal University", photo: "images/people/yansong-chen.jpg?v=4" },
       { name: "Shangchun Teng", role: "Planetary Space Physicist · Research Assistant Professor, Expert in Planetary Plasma Waves & Space Environments", affiliation: "The University of Hong Kong", link: "https://www.earthsciences.hku.hk/people/academic_staff/111/", photo: "images/people/shangchun-teng-adjusted.jpg?v=2" },
       { name: "Xiangsong Wang", role: "Planetary Geologist · Research Assistant Professor, Mercury & Lunar Exploration Researcher", affiliation: "The University of Hong Kong", link: "https://www.earthsciences.hku.hk/people/academic_staff/121/", photo: "images/people/xiangsong-wang.jpg?v=6" },

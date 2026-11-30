@@ -46,6 +46,11 @@ function Card({ p }: { p: Person }) {
 
         </NameTag>
         <p className="mt-1 text-[0.72rem] leading-snug text-[var(--muted)] sm:text-[0.8rem]">{p.role}</p>
+        {p.company && (
+          <p className="mt-1 text-[0.72rem] leading-snug text-[var(--muted)] sm:text-[0.8rem]">
+            <a href={p.company.link} target="_blank" rel="noopener noreferrer" className="dlink">{p.company.label}</a>
+          </p>
+        )}
         {p.affiliation && (
           <p className="mt-1 whitespace-pre-line font-mono text-[0.58rem] leading-snug tracking-[0.01em] text-[var(--amber)] sm:text-[0.64rem] sm:tracking-[0.02em]">
             {p.affiliation}
