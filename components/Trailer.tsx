@@ -9,7 +9,7 @@ export default function Trailer() {
     <div className="mt-10 aspect-video w-full overflow-hidden border border-[var(--line)] bg-black">
       {playing ? (
         <iframe
-          src="https://drive.google.com/file/d/1qGtTk4pQVEJorDjlt6ME3BRao3KrE0UV/preview?autoplay=1"
+          src="https://drive.google.com/file/d/1P79xfWKwnB06ycCgDwMkURyohKOGn3IV/preview?autoplay=1"
           title="AI FILMMATES · JUPITER 2050 — Official Trailer"
           className="h-full w-full border-0"
           allow="autoplay; fullscreen; encrypted-media; picture-in-picture"
