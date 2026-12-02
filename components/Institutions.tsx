@@ -76,9 +76,9 @@ export default function Institutions() {
 
       <Reveal className="mt-12 border-t border-[var(--line)] pt-10 sm:mt-16 sm:pt-12">
         <h3 className="font-display text-xl font-semibold text-[var(--fg)] sm:text-2xl">Technology Sponsorship Partner</h3>
-        <div className="mt-6 inline-flex max-w-full items-center rounded-xl border border-[var(--line)] bg-[var(--panel)] px-6 py-5 sm:px-8 sm:py-6">
+        <div className="mt-6 inline-flex max-w-full items-center rounded-xl border border-[var(--line)] bg-[var(--panel)] px-4 py-4">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="logos/tapnow-full-transparent.png" alt="TapNow" className="h-auto w-[280px] max-w-full object-contain sm:w-[360px]" />
+          <img src="logos/tapnow-full-transparent.png" alt="TapNow" className="h-auto w-[136px] max-w-full object-contain" />
         </div>
       </Reveal>
     </section>
