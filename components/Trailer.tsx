@@ -1,26 +1,39 @@
 "use client";
 
-import { useState } from "react";
+import { useRef, useState } from "react";
 
 export default function Trailer() {
   const [playing, setPlaying] = useState(false);
+  const videoRef = useRef<HTMLVideoElement>(null);
+
+  function playTrailer() {
+    const video = videoRef.current;
+    if (!video) return;
+    setPlaying(true);
+    void video.play().catch(() => {
+      // Keep native controls available if the browser interrupts playback.
+      setPlaying(true);
+    });
+  }
 
   return (
-    <div className="mt-10 aspect-video w-full overflow-hidden border border-[var(--line)] bg-black">
-      {playing ? (
-        <iframe
-          src="https://drive.google.com/file/d/1P79xfWKwnB06ycCgDwMkURyohKOGn3IV/preview?autoplay=1"
-          title="AI FILMMATES · JUPITER 2050 — Official Trailer"
-          className="h-full w-full border-0"
-          allow="autoplay; fullscreen; encrypted-media; picture-in-picture"
-          allowFullScreen
-        />
-      ) : (
+    <div className="relative mt-10 aspect-video w-full overflow-hidden border border-[var(--line)] bg-black">
+      <video
+        ref={videoRef}
+        src="videos/jupiter-2050-trailer-1201.mp4"
+        poster="images/jupiter-2050-trailer-poster-v2.png"
+        aria-label="AI FILMMATES · JUPITER 2050 — Official Trailer"
+        className="h-full w-full object-contain"
+        controls={playing}
+        playsInline
+        preload="none"
+      />
+      {!playing && (
         <button
           type="button"
-          onClick={() => setPlaying(true)}
+          onClick={playTrailer}
           aria-label="Play AI FILMMATES · JUPITER 2050 trailer"
-          className="group relative block h-full w-full cursor-pointer focus-visible:outline-2 focus-visible:-outline-offset-4 focus-visible:outline-[var(--amber)]"
+          className="group absolute inset-0 block h-full w-full cursor-pointer focus-visible:outline-2 focus-visible:-outline-offset-4 focus-visible:outline-[var(--amber)]"
         >
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
