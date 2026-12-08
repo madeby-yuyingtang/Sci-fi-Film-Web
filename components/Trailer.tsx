@@ -20,7 +20,7 @@ export default function Trailer() {
     <div className="relative mt-10 aspect-video w-full overflow-hidden border border-[var(--line)] bg-black">
       <video
         ref={videoRef}
-        src="videos/jupiter-2050-trailer-1201.mp4"
+        src="videos/jupiter-2050-trailer-1208-v02.mp4"
         poster="images/jupiter-2050-trailer-poster-v2.png"
         aria-label="AI FILMMATES · JUPITER 2050 — Official Trailer"
         className="h-full w-full object-contain"
