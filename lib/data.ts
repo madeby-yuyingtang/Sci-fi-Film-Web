@@ -20,6 +20,7 @@ export interface Group {
   code: string; // dossier section code
   eventDate?: string;
   venue?: string;
+  eventLink?: string;
   eventTitle?: string;
   description?: {
     prefix: string;
@@ -83,6 +84,7 @@ export const GROUPS: Group[] = [
     title: "LONDON SYMPOSIUM TEAM",
     eventDate: "8 January 2027 · London, UK",
     venue: "Imperial College London",
+    eventLink: "https://www.imperial.ac.uk/events/217837/new-impossibilities-human-ai-co-creation-in-filmmaking-and-beyond/",
     code: "D",
     description: {
       prefix: "Bringing together leading voices from academia and industry, the London Symposium explores the future of storytelling and filmmaking at the intersection of science, art, and artificial intelligence, fostering interdisciplinary dialogue and international creative exchange.",
