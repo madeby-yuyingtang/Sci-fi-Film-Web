@@ -1,11 +1,13 @@
 "use client";
 
-import { useRef } from "react";
+import { useRef, type CSSProperties } from "react";
 
-const accounts = [
+const accounts: { name: string; url?: string; image: string; crop: boolean; cropStyle?: CSSProperties; accountId?: string }[] = [
   { name: "YouTube", url: "https://www.youtube.com/@FutureCivilization-z1c", image: "/images/community/youtube-qr.png", crop: false },
   { name: "Instagram", url: "https://www.instagram.com/future_civilization_network/", image: "/images/community/instagram-qr.jpg", crop: false },
   { name: "LinkedIn", url: "https://www.linkedin.com/in/future-civilization-network/", image: "/images/community/linkedin-qr.jpg", crop: true },
+  { name: "rednote", image: "/images/community/rednote-qr.jpg", crop: true, cropStyle: { width: "352.5%", left: "-232.14%", top: "-362.5%" }, accountId: "49810251590" },
+  { name: "Douyin", image: "/images/community/douyin-qr.jpg", crop: true, cropStyle: { width: "145.89%", left: "-23.33%", top: "-28.33%" }, accountId: "21208781552" },
 ];
 
 export default function CommunityButton() {
@@ -37,10 +39,11 @@ export default function CommunityButton() {
                 <figcaption className="mb-4 text-center font-display text-lg font-semibold text-[var(--amber)]">{account.name}</figcaption>
                 <a href={account.image} target="_blank" rel="noopener noreferrer" aria-label={`Open ${account.name} QR code full size`} className="relative mx-auto block aspect-square w-full max-w-[300px] overflow-hidden rounded-lg bg-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--amber)]">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={account.image} alt={`Scan to follow Future Civilization on ${account.name}`} className={account.crop ? "absolute h-auto w-[180%] max-w-none" : "h-full w-full object-contain"} style={account.crop ? { left: "-40%", top: "-78%" } : undefined} />
+                  <img src={account.image} alt={`Scan to follow Future Civilization on ${account.name}`} className={account.crop ? "absolute h-auto w-[180%] max-w-none" : "h-full w-full object-contain"} style={account.cropStyle ?? (account.crop ? { left: "-40%", top: "-78%" } : undefined)} />
                 </a>
                 <p className="mt-3 text-center text-xs text-[var(--muted)]">Future Civilization · Official Account</p>
-                <a href={account.url} target="_blank" rel="noopener noreferrer" className="mt-3 block rounded-md border border-[var(--line-2)] px-3 py-2 text-center text-sm text-[var(--amber)] transition-colors hover:bg-white/5">Open {account.name}</a>
+                {account.accountId && <p className="mt-2 text-center font-mono text-xs text-[var(--muted)]">ID: {account.accountId}</p>}
+                {account.url ? <a href={account.url} target="_blank" rel="noopener noreferrer" className="mt-3 block rounded-md border border-[var(--line-2)] px-3 py-2 text-center text-sm text-[var(--amber)] transition-colors hover:bg-white/5">Open {account.name}</a> : <p className="mt-3 text-center text-sm text-[var(--amber)]">Scan with {account.name}</p>}
               </figure>
             ))}
           </div>
