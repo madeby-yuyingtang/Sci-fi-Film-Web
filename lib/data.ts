@@ -84,6 +84,7 @@ export const GROUPS: Group[] = [
     title: "LONDON SYMPOSIUM TEAM",
     eventDate: "8 January 2027 · London, UK",
     venue: "Imperial College London",
+    eventTitle: "New Impossibilities: Human–AI Co-Creation in Filmmaking and Beyond",
     eventLink: "https://www.imperial.ac.uk/events/217837/new-impossibilities-human-ai-co-creation-in-filmmaking-and-beyond/",
     code: "D",
     description: {

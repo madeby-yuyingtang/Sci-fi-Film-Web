@@ -36,3 +36,9 @@
 .footer strong { color:var(--fg); font-weight:400; }
 .footer a { display:inline-block; margin-top:30px; color:var(--amber); font:10px var(--font-mono),monospace; letter-spacing:.15em; }
 @media(max-width:640px) { .nav { padding:22px 20px; font-size:9px; } .content { padding:0 22px; } .header { padding:52px 0 36px; } .eventInfo { grid-template-columns:1fr; gap:18px; margin-top:28px; font-size:14px; } .columnLabels { display:none; } .row { grid-template-columns:1fr; gap:9px; padding:22px 0; } .speaker { padding-top:2px; } .chapter h2 { font-size:17px; gap:13px; } .panel { padding:22px; margin:35px 0; } .panelMeta { align-items:start; flex-direction:column; gap:8px; } .panel li { grid-template-columns:1fr; gap:6px; } }
+
+.embedded .content { padding:0 28px; }
+.embedded .header { padding-top:32px; }
+.embedded .header h1 { font-size:clamp(2.2rem,5vw,3.6rem); }
+.embedded .kicker { margin-top:20px; }
+@media(max-width:640px) { .embedded .content { padding:0 20px; } .embedded .header { padding-top:25px; } }

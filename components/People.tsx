@@ -88,7 +88,7 @@ export default function People() {
                 <p className="mt-2 font-display text-lg text-[var(--fg)]">{g.venue}</p>
                 {g.eventLink && (
                   <a href={g.eventLink} target="_blank" rel="noopener noreferrer" className="mt-3 inline-block font-display text-sm text-[var(--amber)] underline underline-offset-4 hover:text-[var(--fg)]">
-                    View Event Details
+                    View Official Imperial Information
                   </a>
                 )}
               </Reveal>
