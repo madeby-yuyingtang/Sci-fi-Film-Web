@@ -70,7 +70,7 @@ export default function Intro() {
 
         <Reveal className="mt-9 flex flex-wrap gap-4 sm:mt-12">
           <CommunityButton />
-          <a href="#programs" className="inline-flex min-h-12 items-center justify-center rounded-md border border-[var(--amber)] px-6 py-4 font-mono text-sm font-medium text-[var(--amber)] transition-colors hover:bg-[var(--panel-2)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--amber)]">
+          <a href="/london-symposium/" className="inline-flex min-h-12 items-center justify-center rounded-md border border-[var(--amber)] px-6 py-4 font-mono text-sm font-medium text-[var(--amber)] transition-colors hover:bg-[var(--panel-2)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--amber)]">
             EXPLORE OUR PROGRAMS
           </a>
         </Reveal>
