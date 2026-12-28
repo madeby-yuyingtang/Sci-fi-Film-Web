@@ -15,11 +15,11 @@ const chapters: { number: string; title: string; sessions: Session[] }[] = [
   ] },
   { number: "03", title: "Chapter II · Experiencing Film", sessions: [
     { time: "14:05–14:20", title: "Film Perception and Cognition in the Age of AI", speaker: "Prof. Tim Smith", detail: "Chair of Behaviour in Design Engineering & Director of Nerve Lab, Imperial College London" },
-    { time: "14:20–15:00", title: "Coffee & Networking" },
+    { time: "14:20–14:55", title: "Coffee & Networking" },
   ] },
   { number: "04", title: "Chapter III · Shaping the Future of Film", sessions: [
-    { time: "15:00–15:15", title: "Rethinking Film Education and Creative Practice in the Age of AI", speaker: "Dr Szilvia Ruszev", detail: "Award-winning Film Editor & Lecturer in Fiction Film Production, UCL" },
-    { time: "15:15–15:30", title: "Human–AI Co-Creation at Scale: Transforming Creative Production", speaker: "Anna Lidster", detail: "AI Production Lead, WPP Production" },
+    { time: "14:55–15:10", title: "Rethinking Film Education and Creative Practice in the Age of AI", speaker: "Dr Szilvia Ruszev", detail: "Award-winning Film Editor & Lecturer in Fiction Film Production, UCL" },
+    { time: "15:10–15:30", title: "Human–AI Co-Creation Through Craft: Transforming Creative Production", speaker: "Anna Lidster", detail: "AI Production Lead, WPP Production" },
     { time: "15:30–15:45", title: "Reimagining Human–AI Co-Creation in Filmmaking and Audiovisual Production", speaker: "Prof. Mick Grierson", detail: "Professor of Computer Science, Co-Founder & Research Leader, UAL Creative Computing Institute" },
   ] },
 ];
