@@ -44,10 +44,13 @@ export default function SymposiumProgramme({ embedded = false }: { embedded?: bo
     {!embedded && <nav className={styles.nav} aria-label="Programme navigation"><a href="/">FUTURE CIVILIZATION</a><a href="/#brief">Back to home <span aria-hidden="true">↗</span></a></nav>}
     <div className={styles.content}>
       <header className={styles.header}>
-        <p className={styles.eyebrow}>London Symposium · 2027</p>
+        {!embedded && <p className={styles.eyebrow}>London Symposium · 2027</p>}
         <p className={styles.kicker}>Symposium Programme</p>
         <h1>New Impossibilities:<span>Human–AI Co-Creation in Filmmaking and Beyond</span></h1>
-        <div className={styles.eventInfo}><p><strong>8 January 2027</strong><span>12:30–16:30 GMT</span></p><p>Dyson Library, Dyson School of Design Engineering<span>Imperial College London</span></p></div>
+        <div className={styles.eventInfo}>
+          <div><p className={styles.infoLabel}>Date & Time</p><p><strong>8 January 2027</strong><span>12:30–16:30 GMT</span></p></div>
+          <div><p className={styles.infoLabel}>Venue</p><p><strong>Dyson Library</strong><span>Dyson School of Design Engineering<br />Imperial College London</span></p></div>
+        </div>
         <a className={styles.eventLink} href="https://www.imperial.ac.uk/events/217837/new-impossibilities-human-ai-co-creation-in-filmmaking-and-beyond/" target="_blank" rel="noopener noreferrer">View event at Imperial College London <span aria-hidden="true">↗</span></a>
       </header>
       <div className={styles.columnLabels} aria-hidden="true"><span>Time · GMT</span><span>Programme</span><span>Speaker</span></div>

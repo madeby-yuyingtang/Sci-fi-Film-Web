@@ -19,9 +19,9 @@ export default function ProgrammeButton() {
       <span>EXPLORE OUR 2027 PROGRAMS</span>
       <span className="text-[0.68rem] font-normal tracking-normal">at Imperial College London</span>
     </button>
-    <dialog ref={dialog} aria-label="London Symposium Programme" onClose={() => { document.body.style.overflow = previousOverflow.current; }} onClick={event => { if (event.target === event.currentTarget) close(); }} className="community-dialog m-auto max-h-[90svh] w-[calc(100%_-_2rem)] max-w-[1120px] overflow-y-auto rounded-2xl border border-[var(--line-2)] bg-[var(--bg)] p-0 text-[var(--fg)] shadow-2xl backdrop:bg-black/80 backdrop:backdrop-blur-sm">
+    <dialog ref={dialog} aria-label="London Symposium Programme" onClose={() => { document.body.style.overflow = previousOverflow.current; }} onClick={event => { if (event.target === event.currentTarget) close(); }} className="community-dialog m-auto max-h-[94svh] w-[calc(100%_-_1rem)] max-w-[1200px] sm:max-h-[92svh] sm:w-[calc(100%_-_3rem)] overflow-y-auto rounded-2xl border border-[var(--line-2)] bg-[var(--bg)] p-0 text-[var(--fg)] shadow-2xl backdrop:bg-black/80 backdrop:backdrop-blur-sm">
       <div className="sticky top-0 z-10 flex items-center justify-between gap-4 border-b border-[var(--line)] bg-[var(--bg)] px-5 py-3 sm:px-7">
-        <p className="font-mono text-[0.65rem] tracking-[0.12em] text-[var(--amber)]">LONDON SYMPOSIUM · 2027</p>
+        <p className="font-mono text-xs tracking-[0.08em] text-[var(--amber)]">LONDON SYMPOSIUM · 2027</p>
         <button type="button" autoFocus onClick={close} aria-label="Close symposium programme" className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-[var(--line-2)] text-2xl hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-[var(--amber)]">×</button>
       </div>
       <SymposiumProgramme embedded />
